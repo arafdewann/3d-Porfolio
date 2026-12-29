@@ -1,76 +1,51 @@
-# MD Arafat Koyes | Portfolio Website 🚀
+# 3D portfolio example
 
-**Keeping things running. Building what's next.**
+An example portfolio you can make your own. Every personal detail is an X, so you can see where yours goes.
 
-My personal portfolio: a fast, hand-coded site with an interactive 3D gaming PC on the home page, my projects, a blog about the different hats I wear, and a simple way to get in touch. It's built with plain HTML, CSS and JavaScript, no frameworks.
+![The home page with a 3D computer, and the last page with Thor calling lightning](docs/preview.webp)
 
-https://mdarafat-personal-website.vercel.app/
+## How to use it
 
-## About me
+You need Node 22.
 
-I work in operations and scheduling, and I'm passionate about using AI to simplify scheduling, automate repetitive tasks and build practical tools. Alongside that I do web development, AI tools, IT support and security work.
-
-I've built **300+ websites over the last 5 years** through personal projects, freelance work and collaborations. This site is where I show a selection of that work in one place.
-
-## What's on the site
-
-- **Home:** a short intro and an interactive **3D Gaming Desktop PC** you can drag to rotate and scroll to zoom (AR on supported phones)
-- **Projects:**
-  - Small Office IT Lab (VLANs, Active Directory, SOPs, monitoring)
-  - Peregrine Book-offs Solutions (a scheduling tool)
-  - PC Build & System Testing
-  - Content Management System blog platform (Node.js and EJS)
-- **Blog:** short pieces about my experience across operations, web development, AI, IT support and security
-- **Contact:** click Contact to see my email, copy it, or open it in your email app
-
-## Design and features
-
-- Peach, orange and charcoal colour palette with big editorial serif headings
-- Hover effects on buttons, cards, photos and links
-- Sticky navigation with a mobile menu
-- Scrolling ticker band under the hero
-- Responsive layout for phones, tablets and desktops
-- Accessible by default: keyboard focus styles, skip link, readable contrast, and reduced-motion support
-
-## Built with
-
-- HTML
-- CSS (`style.css`)
-- JavaScript (small inline script)
-- [model-viewer](https://modelviewer.dev/) for the 3D model (`.glb`)
-- [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) and [Lora](https://fonts.google.com/specimen/Lora) from Google Fonts
-- Free photos from [Pexels](https://www.pexels.com)
-
-## Project files
-
-```
-index.html     the page content and script
-style.css      all the styling
-README.md      this file
-screenshots/   images used in this README
+```bash
+npm install
+npm run dev
 ```
 
-Keep `index.html` and `style.css` in the same folder, or the page will load without its styling.
+Then open `src/content.ts` and replace each X. That one file has all the text, links and projects. TypeScript tells you if something is missing.
 
-## Run it locally
+- **Your pictures:** put them in `public` and add `image: { src: "/project-1.webp", alt: "What it shows" }` to a project.
+- **Your colours:** change them at the top of `src/style.css`.
+- **Your 3D model:** replace `public/pc.glb` with your own `.glb` file.
+- **Page title and Google text:** change them in `index.html`.
 
-No install needed. Download the files and open `index.html` in your browser.
+## What's on it
 
-## Make it your own
+- A 3D computer you can turn
+- About, projects, journey and blog
+- A last page with a storm. Press the button and Thor lifts his hammer and calls the lightning. There's thunder too, if you turn the sound on.
 
-- **Blog link:** near the bottom of `index.html`, set `const BLOG_URL = "your-blog-address";` to show a "Visit the full blog" button.
-- **Colours:** change the values at the top of `style.css` under `:root`.
-- **3D model:** swap the `src` of the `<model-viewer>` tag for your own `.glb` file.
+It works on phones, with a keyboard, and it stays calm for people who turn off animations.
 
-## Live site
+## What's inside
 
-👉 **[View the live portfolio](https://mdarafat-personal-website.vercel.app/)**
+| Folder | What it does |
+|---|---|
+| `src/content.ts` | All the words |
+| `src/sections` | The parts of the page |
+| `src/three` | The 3D computer |
+| `src/storm` | Sky, rain, lightning, thunder and Thor |
 
-## Connect with me
+It's made with TypeScript, three.js and Vite, with no framework.
 
-I'm always happy to talk web development, AI tools, collaborations or new ideas.
+```bash
+npm test        # check the code and the content
+npm run build   # make the finished site in dist
+```
 
-- 📧 [mdarafatkoyes@gmail.com](mailto:mdarafatkoyes@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/mdarafatkoyes)
+## Credits
 
-**Arafat**t
+- 3D computer: [Gaming Desktop PC](https://sketchfab.com/3d-models/gaming-desktop-pc-d1d8282c9916438091f11aeb28787b66) by [Yolala1232](https://sketchfab.com/Yolala1232), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I made the file smaller. Please keep this credit if you use the model.
+- Thor is drawn in code from the old Norse stories: red beard, iron gloves and a hammer shaped like the ones people wore in the Viking age.
+- Fonts: Playfair Display and Lora, both under the SIL Open Font License.
