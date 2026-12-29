@@ -11,7 +11,8 @@ export function home({ headline, intro, social, ticker }: Content): HTMLElement 
       status.textContent = "Drag to turn it";
     } catch (error) {
       console.warn(error);
-      status.textContent = "The 3D model can't be shown on this device.";
+      frame.replaceChildren(h("img", { class: "still", src: "/pc.webp", alt: "", style: "object-position:center" }));
+      status.textContent = "This device shows a picture instead of the 3D model.";
     }
   });
 

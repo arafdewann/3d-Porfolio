@@ -143,6 +143,7 @@ section { padding-block: 5rem; }
 .card-link { margin-top: auto; align-self: flex-start; font-weight: 600; color: var(--orange-dark); text-decoration: none; border-bottom: 2px solid var(--orange); transition: color 0.2s; }
 .card-link:hover { color: var(--charcoal); }
 
+[hidden] { display: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 main:focus { outline: none; }
 canvas { display: block; }
@@ -182,6 +183,7 @@ canvas { display: block; }
 /* ---------- the last page: storm ---------- */
 .storm { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; padding: 0; background: #0b0b10; color: var(--on-dark); overflow: hidden; }
 .stage { position: absolute; inset: 0; }
+.still { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 72% 50%; }
 .storm > .wrap { position: relative; pointer-events: none; }
 .storm > .wrap a, .storm > .wrap button { pointer-events: auto; }
 .storm > div.wrap { flex: 1; display: flex; align-items: center; }

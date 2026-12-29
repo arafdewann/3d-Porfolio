@@ -36,6 +36,7 @@ export function contact({ email, last, name }: Content): HTMLElement {
       call.disabled = false;
     } catch (error) {
       console.warn(error);
+      stage.replaceChildren(h("img", { class: "still", src: "/storm.webp", alt: "" }));
       call.hidden = true;
       sound.hidden = true;
     }
